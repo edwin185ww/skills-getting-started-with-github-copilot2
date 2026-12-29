@@ -75,21 +75,26 @@ section h3 {
 }
 
 .participants-section {
-  margin-top: 12px;
-  padding-top: 10px;
-  border-top: 1px solid #e6086caa;
+  margin-top: 16px;
+  padding: 14px;
+  border: 1px solid #dfe3f5;
+  border-radius: 8px;
+  background: linear-gradient(145deg, #f8f9ff, #f1f4ff);
 }
 
 .participants-section h5 {
-  margin-bottom: 6px;
-  color: #58dd10;
+  margin-bottom: 10px;
+  color: #1a237e;
   font-size: 15px;
+  font-weight: 700;
 }
 
 .participants-list {
-  list-style: none;
+  display: grid;
+  gap: 7px;
   margin: 0;
-  color: #1cc4466c;
+  padding: 0;
+  list-style: none;
 }
 
 .participants-list li {
@@ -97,10 +102,13 @@ section h3 {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  margin-bottom: 6px;
-  padding: 5px 6px 5px 8px;
-  border-radius: 4px;
-  background-color: rgba(26, 35, 126, 0.05);
+  min-height: 38px;
+  padding: 7px 8px;
+  border: 1px solid #e1e5f5;
+  border-radius: 7px;
+  background-color: #fff;
+  color: #374151;
+  box-shadow: 0 1px 2px rgba(26, 35, 126, 0.05);
 }
 
 .participant-name {
@@ -113,28 +121,30 @@ section h3 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 30px;
-  height: 30px;
-  padding: 6px;
+  width: 28px;
+  height: 28px;
+  padding: 5px;
+  border: 0;
   border-radius: 50%;
   background-color: transparent;
-  color: #3f3737;
-  transition: background-color 0.2s, color 0.2s;
+  color: #6b7280;
+  transition: background-color 0.2s, color 0.2s, transform 0.2s;
 }
 
 .participant-delete:hover {
   background-color: #ffebee;
-  color: #20ea09;
+  color: #c62828;
+  transform: scale(1.05);
 }
 
 .participant-delete svg {
-  width: 18px;
-  height: 18px;
+  width: 16px;
+  height: 16px;
   fill: currentColor;
 }
 
 .participants-empty {
-  color: #e69494;
+  color: #6b7280;
   font-style: italic;
 }
 
